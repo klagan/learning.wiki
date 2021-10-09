@@ -1,4 +1,4 @@
-# Introduction
+# What is API Management Service?
 
 API management service (APIM) enables the management and access to APIs. It controls the flow of traffic and the orchestration of backend calls. It can manage quota limits and throttle calls where required which helps tune your service across consumers.
 

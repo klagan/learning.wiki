@@ -1,10 +1,10 @@
-# My menu
-* [Home][home]
-    * [Kam Lagan][kam]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+# My Learning
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+* [Home][home]
+* [Azure][azure]
+* [Azure Active Directory][aad]
+
+[home]: https://github.com/klagan/learning/wiki/Home
+[azure]: https://github.com/klagan/learning/wiki/Azure
+[aad]: https://github.com/klagan/learning/wiki/Azure-Active-Directory
 [kam]: https://google.com
