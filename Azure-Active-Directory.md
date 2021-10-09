@@ -1,4 +1,4 @@
-# What is Azure Active Directory?
+# Azure Active Directory
 
 AAD is a collection of identities. It is [non-regional](https://azure.microsoft.com/en-gb/global-infrastructure/services/?products=active-directory).
 
