@@ -1,4 +1,4 @@
-# Introduction
+# Navigating Azure
 
 Azure areas to study are:
 
