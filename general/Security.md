@@ -7,7 +7,7 @@
 - tls encrypts the line
 - http on a tls encrypted line becomes https
 
-![https](../.images/http-https.png)
+![https](.images/http-https.png)
 
 ## What is end-to-end encryption?
 
