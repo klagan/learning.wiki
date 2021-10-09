@@ -62,4 +62,12 @@ Recommendations:
 
 [source](https://social.msdn.microsoft.com/Forums/en-US/a16a3dfc-88ac-4b7b-8d0a-685227f8b74b/app-service-plan-and-availability-zones)
 
+<<<<<<< HEAD
 ![resiliency](.images/resilience.png)
+=======
+<img src="../.images/resilience.png" alt="resilience" width="600"/>
+
+![kam](../.images/resilience.png)
+
+[[../.images/resilience.png]]
+>>>>>>> c01f1721088515eecede18bfef6c47fcf3628742
