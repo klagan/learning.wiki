@@ -1,6 +1,6 @@
 # What are some different gateways?
 
-## Load balancer (transport layer 4)
+## Load balancer
 
 - pretty dumb
 - works at TCP/UDP level
