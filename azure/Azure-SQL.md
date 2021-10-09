@@ -60,7 +60,9 @@ Lift-and-shift your SQL Server workloads with ease and maintain 100% SQL Server 
 
 - good for intermittent or unpredictable workloads
 - per second cost basis max memory, processor
-- hyperscale
+
+### Hyperscale
+
 - large scale clients
 - different architecture behind the scenes
 - unlimited storage
