@@ -31,4 +31,3 @@ Consider 5 micro-services communicating with each other against:
 Against all 5 micro-services communicating with a broker like an api gateway:
 
 <img src=".images/mesh.png" alt="mesh" width="600" />
-
