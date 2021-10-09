@@ -53,12 +53,12 @@ Microsoft release new services with the following model:
 e.g. If there is latency or issues talking to our integrated storage, the app is failed over to a secondary storage account.
 We **don't** explicitly call out how the infrastructure is configured but there are mechanisms in place to help provide *resiliency*.
 
-Even with these mechanisms, for true availability taking in context of possible regional issues, its recommended to deploy to at least two regions.
+Even with these mechanisms, for true availability taking in the context of possible regional issues, it's recommended to deploy to at least two regions.
 
 Recommendations:
 
 1. At least two instances per app service plan.
-2. Geo replication using two regions.
+2. Geo-replication using two regions.
 
 [source](https://social.msdn.microsoft.com/Forums/en-US/a16a3dfc-88ac-4b7b-8d0a-685227f8b74b/app-service-plan-and-availability-zones)
 
