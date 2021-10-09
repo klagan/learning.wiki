@@ -1,4 +1,4 @@
-# Navigating Azure
+# Navigating Azure learning
 
 Azure areas to study are:
 
@@ -22,11 +22,11 @@ According to the Cloud Native Computing Foundation (CNCF)
 - declarative api (intent not prescriptive, request outcome)
 - immutable infrastructure
 
-### What is "service mesh"?
+### What is a "service mesh"?
 
 Consider 5 micro-services communicating with each other against:
 
-<img src=".images/ms.png" alt="ms" width="600" />
+<img src=".images/microservice.png" alt="ms" width="600" />
 
 Against all 5 micro-services communicating with a broker like an api gateway:
 
