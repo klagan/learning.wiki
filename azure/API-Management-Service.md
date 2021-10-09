@@ -4,8 +4,8 @@ API management service (APIM) enables the management and access to APIs. It cont
 
 ## Auth server vs Identity server
 
-[Link 1](https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/apis/protect-apis)  
-[Link 2](https://docs.microsoft.com/en-us/azure/api-management/api-management-howto-protect-backend-with-aad)  
+[Link 1](https://docs.microsoft.com/azure/architecture/reference-architectures/apis/protect-apis)  
+[Link 2](https://docs.microsoft.com/azure/api-management/api-management-howto-protect-backend-with-aad)  
 [Link 3](https://techcommunity.microsoft.com/t5/azure-paas-blog/protect-api-s-using-oauth-2-0-in-apim/ba-p/2309538?lightbox-message-images-2309538=276648iEC41904766E90828)
 
 ### OAuth2
@@ -18,52 +18,52 @@ API management service (APIM) enables the management and access to APIs. It cont
 - Utilises authentication and authorisation server
 - for user login of the developer console
 
-[Link 1](https://docs.microsoft.com/en-gb/azure/api-management/api-management-howto-log-event-hubs)  
-[Link 2](https://docs.microsoft.com/en-us/rest/api/apimanagement/2019-12-01/logger/create-or-update)  
+[Link 1](https://docs.microsoft.com/azure/api-management/api-management-howto-log-event-hubs)  
+[Link 2](https://docs.microsoft.com/rest/api/apimanagement/2019-12-01/logger/create-or-update)  
 [Link 3](https://www.svenmalvik.com/azure-apim-with-eventhub/)
 
 ## Event hub integration
 
-[Link 1](https://docs.microsoft.com/en-us/azure/event-hubs/event-hubs-diagnostic-logs)  
-[Link 2](https://azure.microsoft.com/en-us/updates/azure-api-management-and-azure-event-hubs-integration/)  
-[Link 3](https://azure.microsoft.com/en-us/resources/videos/integrate-azure-api-management-with-event-hubs/)  
+[Link 1](https://docs.microsoft.com/azure/event-hubs/event-hubs-diagnostic-logs)  
+[Link 2](https://azure.microsoft.com/updates/azure-api-management-and-azure-event-hubs-integration/)  
+[Link 3](https://azure.microsoft.com/resources/videos/integrate-azure-api-management-with-event-hubs/)  
 
 ## Sample policy
 
 ```xml
 <policies>
-<inbound>
-<base />
-<cors>
-<allowed-origins>
-<origin>*</origin>
-</allowed-origins>
-<allowed-methods>
-<method>*</method>
-</allowed-methods>
-<allowed-headers>
-<header>*</header>
-</allowed-headers>
-<expose-headers>
-<header>*</header>
-</expose-headers>
-</cors>
-<validate-jwt header-name="Authorization" failed-validation-httpcode="401" failed-validation-error-message="Unauthorized API Call" require-expiration-time="true" require-signed-tokens="true">
-<openid-config url="https://login.microsoftonline.com/dbc0b3d7-2cd0-4005-a69a-78bae0530978/v2.0/.well-known/openid-configuration" />
-<audiences>
-<audience>cdf0d60d-e236-4914-85b1-972818c65baa</audience>
-</audiences>
-<issuers>
-<issuer>https://login.microsoftonline.com/dbc0b3d7-2cd0-4005-a69a-78bae0530978/v2.0</issuer>
-</issuers>
-</validate-jwt>
-<set-backend-service backend-id="coreapi-backend" />
-</inbound>
-<backend>
-<forward-request />
-</backend>
-<outbound />
-<on-error />
+    <inbound>
+        <base />
+        <cors>
+            <allowed-origins>
+                <origin>*</origin>
+            </allowed-origins>
+            <allowed-methods>
+                <method>*</method>
+            </allowed-methods>
+            <allowed-headers>
+                <header>*</header>
+            </allowed-headers>
+            <expose-headers>
+                <header>*</header>
+            </expose-headers>
+        </cors>
+        <validate-jwt header-name="Authorization" failed-validation-httpcode="401" failed-validation-error-message="Unauthorized API Call" require-expiration-time="true" require-signed-tokens="true">
+            <openid-config url="https://login.microsoftonline.com/dbc0b3d7-2cd0-4005-a69a-78bae0530978/v2.0/.well-known/openid-configuration" />
+            <audiences>
+                <audience>cdf0d60d-e236-4914-85b1-972818c65baa</audience>
+            </audiences>
+            <issuers>
+                <issuer>https://login.microsoftonline.com/dbc0b3d7-2cd0-4005-a69a-78bae0530978/v2.0</issuer>
+            </issuers>
+        </validate-jwt>
+        <set-backend-service backend-id="coreapi-backend" />
+    </inbound>
+    <backend>
+        <forward-request />
+    </backend>
+    <outbound />
+    <on-error />
 </policies>
 ```
 
@@ -74,7 +74,7 @@ API management service (APIM) enables the management and access to APIs. It cont
 • an application asks consent of permissions to access user data
 • an application sets a user role
 
-[Link 1](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-protected-web-api-verification-scope-app-roles)
+[Link 1](https://docs.microsoft.com/azure/active-directory/develop/scenario-protected-web-api-verification-scope-app-roles)
 
 ```csharp
 [Authorize]
