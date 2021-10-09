@@ -1,5 +1,6 @@
 # My menu
 * [Home][home]
+    * [Kam Lagan][kam]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 
