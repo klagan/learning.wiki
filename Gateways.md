@@ -5,10 +5,7 @@
 - pretty dumb
 - works at TCP/UDP level
 - passes data on but never looks at it
-
-## Load balancer
-
-- Used to load balance on the transport layer (layer 4 eg: 192.168.0.1:8080 -> backend pool 1)
+- used to load balance on the transport layer (layer 4 eg: 192.168.0.1:8080 -> backend pool 1)
 - NAT for public access
 - preserves source IP and details
 - acts more like a switch by not interacting with the payloads
