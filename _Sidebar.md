@@ -17,7 +17,7 @@
 [gateways]: https://github.com/klagan/learning/wiki/Gateways
 [apim]: https://github.com/klagan/learning/wiki/API-Management-Service
 [kql]: https://github.com/klagan/learning/wiki/Kusto-Query-Language
-[development]: [https://github.com/klagan/learning/wiki/Development]
+[dev]: [https://github.com/klagan/learning/wiki/Development]
 [sql]: https://github.com/klagan/learning/wiki/SQL
 [deployment]: [https://github.com/klagan/learning/wiki/Deployment]
 [security]: https://github.com/klagan/learning/wiki/Security
