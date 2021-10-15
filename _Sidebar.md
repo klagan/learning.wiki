@@ -25,7 +25,7 @@
 [sql]: https://github.com/klagan/learning/wiki/SQL
 [deployment]: [https://github.com/klagan/learning/wiki/Deployment]
 [security]: https://github.com/klagan/learning/wiki/Security
-[k8s]: https://github.com/klagan/learning/wiki/kubernetes
+[k8s]: [https://github.com/klagan/learning/wiki/kubernetes]
 [k8snav]: https://github.com/klagan/learning/wiki/Navigation
-[k8sresource]: https://github.com/klagan/learning/wiki/Resources
+[k8sresources]: https://github.com/klagan/learning/wiki/Resources
 [k8sing]: https://github.com/klagan/learning/wiki/Ingress
