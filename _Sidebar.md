@@ -10,6 +10,10 @@
   * [SQL][sql]
 * [Deployment][deployment]
 * [Security][security]
+* [Kubernetes][k8s]
+  * [Navigating][k8snav]
+  * [Resources][k8sresources]
+  * [Ingress][k8sing]
 
 [home]: https://github.com/klagan/learning/wiki/Home
 [azure]: https://github.com/klagan/learning/wiki/Azure
@@ -21,3 +25,7 @@
 [sql]: https://github.com/klagan/learning/wiki/SQL
 [deployment]: [https://github.com/klagan/learning/wiki/Deployment]
 [security]: https://github.com/klagan/learning/wiki/Security
+[k8s]: https://github.com/klagan/learning/wiki/kubernetes
+[k8snav]: https://github.com/klagan/learning/wiki/Navigation
+[k8sresource]: https://github.com/klagan/learning/wiki/Resources
+[k8sing]: https://github.com/klagan/learning/wiki/Ingress
