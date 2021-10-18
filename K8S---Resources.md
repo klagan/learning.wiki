@@ -107,7 +107,7 @@ A `specification selector` is a definition of how and what to monitor.  The exam
 
 The *template* details what the resources created by the deployment should look like. The example details that any pods created by the deployment should be assigned a label of `nginx`.
 
-![resource targeting](../.images/k8s-resource-targeting.png)
+![resource targeting](.images/k8s-resource-targeting.png)
 
 ## Sources
 
