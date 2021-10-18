@@ -75,3 +75,17 @@ spec:
               number: 80
 
 ```
+
+## Adding TLS with LetsEncrypt
+
+```helm
+# add the cert-manager
+helm repo add jetstack https://charts.jetstack.io
+helm repo update
+
+# install custom resource definitions (crd)
+kubectl apply -f https://github.com/jetstack/cert-manager/releases/download/v1.5.4/cert-manager.crds.yaml
+
+# install cluster issuer
+
+```
