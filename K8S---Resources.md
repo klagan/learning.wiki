@@ -103,19 +103,11 @@ Newer cluster resources have provisions for `matchLabels` and `matchExpressions`
 
 ## Template
 
-A template is a definition of how a resource should look.
+A `specification selector` is a definition of how and what to monitor.  The example details that the cluster should monitor any cluster resources with a label of `nginx` and ensure they are running three copies.
 
-The following example details a deployment specification and a template.
+The *template* details what the resources created by the deployment should look like. The example details that any pods created by the deployment should be assigned a label of `nginx`.
 
-The *deployment specification* details what resources to target for monitoring.  
-
-The example shows that the cluster should monitor any cluster resources with a label of `nginx` and ensure they are running three copies.
-
-The *template* details what the resources created by the deployment should look like.
-
-The example shows that any pods created by the deployment should be assigned a label of `nginx`.
-
-[resource targeting](../.images/k8s-resource-targeting.png)
+![resource targeting](../.images/k8s-resource-targeting.png)
 
 ## Sources
 
