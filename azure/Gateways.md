@@ -74,7 +74,7 @@
 
 ### Azure Front Door vs Azure Traffic Manager
 
-- `Front Door` is to `Traffic Manager` what `Load Balancer` is to `Application Gateway`
+- `Front Door` is to `Traffic Manager` what `Application Gateway` is to `Load Balancer`
 - both are layer 7
 
 ## What is DNS routing
