@@ -8,6 +8,8 @@
   * [KQL][kql]
 * [Development tips][dev]
   * [SQL][sql]
+  * [Cloud Native][cloudNative]
+  * [Twelve factor application][twelveFactor]
 * [Deployment][deployment]
 * [Security][security]
 * [Kubernetes][k8s]
@@ -23,6 +25,8 @@
 [kql]: https://github.com/klagan/learning/wiki/Kusto-Query-Language
 [dev]: [https://github.com/klagan/learning/wiki/Development]
 [sql]: https://github.com/klagan/learning/wiki/SQL
+[cloudNative]: [https://github.com/klagan/learning/wiki/cloudNative]
+[twelveFactor]: https://github.com/klagan/learning/wiki/The--Twelve--Factor--Application
 [deployment]: [https://github.com/klagan/learning/wiki/Deployment]
 [security]: https://github.com/klagan/learning/wiki/Security
 [k8s]: [https://github.com/klagan/learning/wiki/kubernetes]
