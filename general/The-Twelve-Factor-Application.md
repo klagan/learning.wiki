@@ -1,6 +1,6 @@
 # Getting started
 
-The twelve factor application is a methodology for building software as a service.  The methodology was further revised in 2021 by Kevin Hoffman who added three more tenets but the title remained.
+The twelve factor application is a methodology for building software as a service.  The methodology was further revised in 2016 by Kevin Hoffman who added three more tenets but the title remained.
 
 ![the twelve factor application](.images/twelve-factor/twelve-factor-overview.png)
 
