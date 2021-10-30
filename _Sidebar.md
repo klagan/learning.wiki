@@ -27,7 +27,7 @@
 [dev]: [https://github.com/klagan/learning/wiki/Development]
 [sql]: https://github.com/klagan/learning/wiki/SQL
 [cloudNative]: [https://github.com/klagan/learning/wiki/cloudNative]
-[dbtheory]: https://github.com/klagan/learning/wiki/Database-Theory.md
+[dbtheory]: https://github.com/klagan/learning/wiki/database-theory
 [twelveFactor]: https://github.com/klagan/learning/wiki/The-Twelve-Factor-Application
 [deployment]: [https://github.com/klagan/learning/wiki/Deployment]
 [security]: https://github.com/klagan/learning/wiki/Security
