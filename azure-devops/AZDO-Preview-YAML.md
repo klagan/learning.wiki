@@ -1,0 +1,38 @@
+# Getting started
+
+Building `YAML` files is fraught with issues in basic syntax.  We can mitigate a lot of the back and forth in testing the pipeline by validating the syntax in a `what if` scenario.
+
+We shall assume the following .yaml file as a pipeline:
+
+```bash
+trigger:
+  - master
+  
+pool:
+  vmImage: 'Ubuntu-16.04'
+
+variables:
+  buildConfiguration: 'Release'
+
+steps:
+- script: dotnet build --configuration $(buildConfiguration)
+  displayName: 'dotnet build $(buildConfiguration)'
+```
+
+To check the syntax we need to `POST` THE `.YAML` to the endpoint `POST dev.azure.com/<org>/<project>/_apis/pipelines/<pipelineId>/runs?api-version=5.1-preview`.
+
+Donovan Brown wrote a powershell library - [VSTeam](https://github.com/MethodsAndPractices/vsteam) - that helps simplify a lot of Azure DevOps interactions.  One of the modules simplifies the `.yaml` syntax validation.
+
+```powershell
+# install the powershell library
+Install-Module -Name VSTeam -RequiredVersion 6.4.6
+
+# set the environment
+Set-VSTeam
+
+$pipelineName='my-pipeline'
+$pipelineId=$(az pipelines list --query "[?name=='$pipelineName'].{Id:id}" -o tsv)
+
+# run validation on pipeline $pipelineId for project MyProject with yaml azure-pipelines.yml
+Test-VSTeamYamlPipeline -PipelineId $pipelineId -FilePath .\azure-pipelines.yml -ProjectName MyProject
+```

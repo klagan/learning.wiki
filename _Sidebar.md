@@ -6,6 +6,8 @@
   * [Gateways][gateways]
   * [API Management Service][apim]
   * [KQL][kql]
+* [Azure DevOps][azdo]
+  * [YAML][yaml]
 * [Development tips][dev]
   * [SQL][sql]
   * [Cloud Native][cloudNative]
@@ -24,6 +26,8 @@
 [gateways]: https://github.com/klagan/learning/wiki/Gateways
 [apim]: https://github.com/klagan/learning/wiki/API-Management-Service
 [kql]: https://github.com/klagan/learning/wiki/Kusto-Query-Language
+[azdo]: [https://github.com/klagan/learning/wiki/azdo]
+[yaml]: https://github.com/klagan/learning/wiki/AZDO-Preview-YAML
 [dev]: [https://github.com/klagan/learning/wiki/Development]
 [sql]: https://github.com/klagan/learning/wiki/SQL
 [cloudNative]: [https://github.com/klagan/learning/wiki/cloudNative]
