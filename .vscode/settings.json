@@ -10,6 +10,10 @@
         "datree",
         "Disposability",
         "Kubernetes",
-        "Lagan"
+        "Lagan",
+        "RDBMS",
+        "tidb",
+        "Vitessdb",
+        "yugabytedb"
     ]
 }
