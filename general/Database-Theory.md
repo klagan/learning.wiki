@@ -31,9 +31,13 @@ This means that in the case of a partition failure e.g. network failure, a distr
 
 ## Example
 
+[source](https://towardsdev.com/what-is-cap-theorem-91c6faab5de6)
+
 Consider a scenario where there are two nodes which are accessible by a load balancer and replicate changes between them via any arbitrary means.  We have stated the system contains partitions and by definition must support partition tolerance.  
 
 Now consider a network communication failure between the nodes.  We cannot keep the data in sync so we must decide on whether we choose consistency or availability.
+
+This problem is the root of CAP Theorem. We cannot have both Consistency and Availability in the event of a partition (a loss of communication between nodes) we must choose between the two.
 
 There are generally three types of systems to solve this:
 
