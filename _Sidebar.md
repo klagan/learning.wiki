@@ -36,7 +36,7 @@
 [dbtheory]: https://github.com/klagan/learning/wiki/database-theory
 [twelveFactor]: https://github.com/klagan/learning/wiki/The-Twelve-Factor-Application
 [devproc]: https://github.com/klagan/learning/wiki/Development-process
-[devprocBuild]: https://github.com/klagan/learning/wiki/Build.md
+[devprocBuild]: https://github.com/klagan/learning/wiki/Build
 [deployment]: [https://github.com/klagan/learning/wiki/Deployment]
 [security]: https://github.com/klagan/learning/wiki/Security
 [k8s]: [https://github.com/klagan/learning/wiki/kubernetes]
