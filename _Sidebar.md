@@ -15,6 +15,11 @@
 * [Development process][devproc]
   * [Twelve factor application][twelveFactor]
   * [Build][devprocBuild]
+    * [Continuous Integration][devprocIntegration]
+    * [Continuous Delivery][devprocDelivery]
+    * [Continuous Deployment][devprocDeployment]
+  * [Release][devprocRelease]
+  * [Run][devprocRun]
 * [Deployment][deployment]
 * [Security][security]
 * [Kubernetes][k8s]
@@ -34,9 +39,16 @@
 [sql]: https://github.com/klagan/learning/wiki/SQL
 [cloudNative]: [https://github.com/klagan/learning/wiki/cloudNative]
 [dbtheory]: https://github.com/klagan/learning/wiki/database-theory
-[twelveFactor]: https://github.com/klagan/learning/wiki/The-Twelve-Factor-Application
+
 [devproc]: https://github.com/klagan/learning/wiki/Development-process
-[devprocBuild]: https://github.com/klagan/learning/wiki/Build
+  [twelveFactor]: https://github.com/klagan/learning/wiki/The-Twelve-Factor-Application
+  [devprocBuild]: https://github.com/klagan/learning/wiki/Build
+    [devprocIntegration]: https://github.com/klagan/learning/wiki/Continuous-integration
+    [devprocDelivery]: https://github.com/klagan/learning/wiki/Continuous-delivery
+    [devprocDeployment]: https://github.com/klagan/learning/wiki/Continuous-deployment
+  [devprocRelease]: https://github.com/klagan/learning/wiki/Release
+  [devprocRun]: https://github.com/klagan/learning/wiki/Run
+  
 [deployment]: [https://github.com/klagan/learning/wiki/Deployment]
 [security]: https://github.com/klagan/learning/wiki/Security
 [k8s]: [https://github.com/klagan/learning/wiki/kubernetes]
