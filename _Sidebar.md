@@ -63,18 +63,18 @@
   [devDotnetcore]: []
   [devLinux]: []
   [devBash]: []
-    [devBashDates]: https://github.com/klagan/learning/wiki/devBashDates
-    [devBashDisks]: https://github.com/klagan/learning/wiki/devBashDisks
-    [devBashRest]: https://github.com/klagan/learning/wiki/devBashRest
-    [devBashSudo]: https://github.com/klagan/learning/wiki/devBashSudo
-    [devBashPython]: https://github.com/klagan/learning/wiki/devBashPython
+    [devBashDates]: https://github.com/klagan/learning/wiki/Bash-dates
+    [devBashDisks]: https://github.com/klagan/learning/wiki/Bash-disks
+    [devBashRest]: https://github.com/klagan/learning/wiki/Bash-REST
+    [devBashSudo]: https://github.com/klagan/learning/wiki/Bash-sudo
+    [devBashPython]: https://github.com/klagan/learning/wiki/Bash-Python
   [devPwsh]: []
   [devDb]: https://github.com/klagan/learning/wiki/devDb
   [devSql]: https://github.com/klagan/learning/wiki/devSql
   [devDocker]: []
   [devK8s]: []
-    [devK8sNav]: https://github.com/klagan/learning/wiki/devK8sNav
-    [devK8sResources]: https://github.com/klagan/learning/wiki/devK8sResource
-    [devK8sIng]: https://github.com/klagan/learning/wiki/devK8sIng
+    [devK8sNav]: https://github.com/klagan/learning/wiki/K8S-Navigation
+    [devK8sResources]: https://github.com/klagan/learning/wiki/K8S-Resources
+    [devK8sIng]: https://github.com/klagan/learning/wiki/K8S-Ingress
 
 [security]: https://github.com/klagan/learning/wiki/security
