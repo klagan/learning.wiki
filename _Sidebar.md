@@ -1,57 +1,80 @@
 # My Learning
 
 * [Home][home]
-* [Azure][azure]
-  * [Azure Active Directory][aad]
-  * [Gateways][gateways]
-  * [API Management Service][apim]
-  * [KQL][kql]
-* [Azure DevOps][azdo]
-  * [YAML][yaml]
-* [Development tips][dev]
-  * [SQL][sql]
-  * [Cloud Native][cloudNative]
-  * [Database Theory][dbtheory]
-* [Development process][devproc]
-  * [Twelve factor application][twelveFactor]
-  * [Build][devprocBuild]
-    * [Continuous Integration][devprocIntegration]
-    * [Continuous Delivery][devprocDelivery]
-    * [Continuous Deployment][devprocDeployment]
-  * [Release][devprocRelease]
-  * [Run][devprocRun]
-* [Deployment][deployment]
+* [Cloud Provider][cloudProvider]
+  * [Azure][az]
+    * [Azure DevOps][azAzdo]
+      * [YAML][azAzdoYaml]
+    * [Azure Active Directory][azAad]
+    * [Gateways][azGateways]
+    * [API Management Service][azApim]
+    * [Azure SQL][azSql]
+    * [KQL][azKql]
+  * [AWS][aws]
+  * [GCP][gcp]
+* [Cloud Native][cloudNative]
+  * [Twelve-Factor Application][cloudNativeTwelveFactor]
+* [Delivery pipeline][deliveryPipeline]
+  * [Build][deliveryPipelineBuild]
+  * [Release][deliveryPipelineRelease]
+  * [Run][deliveryPipelineRun]
+* [Development][dev]
+  * [.Net Core][devDotnetcore]
+  * [Linux][devLinux]
+  * [Bash][devBash]
+    * [Dates][bashDates]
+    * [Disks][bashDisks]
+    * [REST][bashRest]
+    * [sudo][bashSudo]
+    * [Python][bashPython]
+  * [Powershell][devPwsh]
+  * [Database][devDb]
+  * [SQL][devSql]
+  * [Docker][devDocker]
+  * [Kubernetes][devK8s]
+    * [Navigating][devK8sNav]
+    * [Resources][devK8sResources]
+    * [Ingress][devK8sIng]
 * [Security][security]
-* [Kubernetes][k8s]
-  * [Navigating][k8snav]
-  * [Resources][k8sresources]
-  * [Ingress][k8sing]
 
 [home]: https://github.com/klagan/learning/wiki/Home
-[azure]: https://github.com/klagan/learning/wiki/Azure
-[aad]: https://github.com/klagan/learning/wiki/Azure-Active-Directory
-[gateways]: https://github.com/klagan/learning/wiki/Gateways
-[apim]: https://github.com/klagan/learning/wiki/API-Management-Service
-[kql]: https://github.com/klagan/learning/wiki/Kusto-Query-Language
-[azdo]: [https://github.com/klagan/learning/wiki/azdo]
-[yaml]: https://github.com/klagan/learning/wiki/AZDO-Preview-YAML
-[dev]: [https://github.com/klagan/learning/wiki/Development]
-[sql]: https://github.com/klagan/learning/wiki/SQL
-[cloudNative]: [https://github.com/klagan/learning/wiki/cloudNative]
-[dbtheory]: https://github.com/klagan/learning/wiki/database-theory
 
-[devproc]: https://github.com/klagan/learning/wiki/Development-process
-  [twelveFactor]: https://github.com/klagan/learning/wiki/The-Twelve-Factor-Application
-  [devprocBuild]: https://github.com/klagan/learning/wiki/Build
-    [devprocIntegration]: https://github.com/klagan/learning/wiki/Continuous-integration
-    [devprocDelivery]: https://github.com/klagan/learning/wiki/Continuous-delivery
-    [devprocDeployment]: https://github.com/klagan/learning/wiki/Continuous-deployment
-  [devprocRelease]: https://github.com/klagan/learning/wiki/Release
-  [devprocRun]: https://github.com/klagan/learning/wiki/Run
-  
-[deployment]: [https://github.com/klagan/learning/wiki/Deployment]
-[security]: https://github.com/klagan/learning/wiki/Security
-[k8s]: [https://github.com/klagan/learning/wiki/kubernetes]
-[k8snav]: https://github.com/klagan/learning/wiki/K8S-Navigation
-[k8sresources]: https://github.com/klagan/learning/wiki/K8S-Resources
-[k8sing]: https://github.com/klagan/learning/wiki/K8S-Ingress
+[cloudProvider]: []
+  [az]: https://github.com/klagan/learning/wiki/az
+    [azAzdo]: []
+      [azAzdoYaml]: https://github.com/klagan/learning/wiki/azAzdoYaml
+    [azAad]: https://github.com/klagan/learning/wiki/azAad
+    [azGateways]: https://github.com/klagan/learning/wiki/azGateways
+    [azApim]: https://github.com/klagan/learning/wiki/azApim
+    [azSql]: https://github.com/klagan/learning/wiki/azSql
+    [azKql]: https://github.com/klagan/learning/wiki/azKql
+  [aws]: []
+  [gcp]: []
+
+[cloudNative]: []
+  [cloudNativeTwelveFactor]: https://github.com/klagan/learning/wiki/cloudNativeTwelveFactor
+
+[deliveryPipeline]: []
+  [deliveryPipelineBuild]: [https://github.com/klagan/learning/wiki/deliveryPipelineBuild]
+  [deliveryPipelineRelease]: [https://github.com/klagan/learning/wiki/deliveryPipelineRelease]
+  [deliveryPipelineRun]: [https://github.com/klagan/learning/wiki/deliveryPipelineRun]
+
+[dev]: []
+  [devDotnetcore]: []
+  [devLinux]: []
+  [devBash]: []
+    [devBashDates]: https://github.com/klagan/learning/wiki/devBashDates
+    [devBashDisks]: https://github.com/klagan/learning/wiki/devBashDisks
+    [devBashRest]: https://github.com/klagan/learning/wiki/devBashRest
+    [devBashSudo]: https://github.com/klagan/learning/wiki/devBashSudo
+    [devBashPython]: https://github.com/klagan/learning/wiki/devBashPython
+  [devPwsh]: []
+  [devDb]: https://github.com/klagan/learning/wiki/devDb
+  [devSql]: https://github.com/klagan/learning/wiki/devSql
+  [devDocker]: []
+  [devK8s]: []
+    [devK8sNav]: https://github.com/klagan/learning/wiki/devK8sNav
+    [devK8sResources]: https://github.com/klagan/learning/wiki/devK8sResource
+    [devK8sIng]: https://github.com/klagan/learning/wiki/devK8sIng
+
+[security]: https://github.com/klagan/learning/wiki/security
