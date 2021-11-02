@@ -57,9 +57,9 @@
   [cloudNativeAz]: https://github/com/klagan/learning/wiki/Azure-Well-Architected-Framework
 
 [deliveryPipeline]: https://github.com/klagan/learning/wiki/Delivery-pipeline
-  [deliveryPipelineBuild]: https://github.com/klagan/learning/wiki/Delivery-pipeline--Build
-  [deliveryPipelineRelease]: https://github.com/klagan/learning/wiki/Delivery-pipeline--Release
-  [deliveryPipelineRun]: https://github.com/klagan/learning/wiki/Delivery-pipeline--Run
+  [deliveryPipelineBuild]: https://github.com/klagan/learning/wiki/Delivery-pipeline---Build
+  [deliveryPipelineRelease]: https://github.com/klagan/learning/wiki/Delivery-pipeline---Release
+  [deliveryPipelineRun]: https://github.com/klagan/learning/wiki/Delivery-pipeline---Run
 
 [dev]: []
   [devDotnetcore]: []
