@@ -22,11 +22,11 @@
   * [.Net Core][devDotnetcore]
   * [Linux][devLinux]
   * [Bash][devBash]
-    * [Dates][bashDates]
-    * [Disks][bashDisks]
-    * [REST][bashRest]
-    * [sudo][bashSudo]
-    * [Python][bashPython]
+    * [Dates][devBashDates]
+    * [Disks][devBashDisks]
+    * [REST][devBashRest]
+    * [sudo][devBashSudo]
+    * [Python][devBashPython]
   * [Powershell][devPwsh]
   * [Database][devDb]
   * [SQL][devSql]
@@ -55,9 +55,9 @@
   [cloudNativeTwelveFactor]: https://github.com/klagan/learning/wiki/cloudNativeTwelveFactor
 
 [deliveryPipeline]: []
-  [deliveryPipelineBuild]: [https://github.com/klagan/learning/wiki/deliveryPipelineBuild]
-  [deliveryPipelineRelease]: [https://github.com/klagan/learning/wiki/deliveryPipelineRelease]
-  [deliveryPipelineRun]: [https://github.com/klagan/learning/wiki/deliveryPipelineRun]
+  [deliveryPipelineBuild]: https://github.com/klagan/learning/wiki/deliveryPipelineBuild
+  [deliveryPipelineRelease]: https://github.com/klagan/learning/wiki/deliveryPipelineRelease
+  [deliveryPipelineRun]: https://github.com/klagan/learning/wiki/deliveryPipelineRun
 
 [dev]: []
   [devDotnetcore]: []
