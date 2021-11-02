@@ -14,6 +14,7 @@
   * [GCP][gcp]
 * [Cloud Native][cloudNative]
   * [Twelve-Factor Application][cloudNativeTwelveFactor]
+  * [Azure][cloudNativeAz]
 * [Delivery pipeline][deliveryPipeline]
   * [Build][deliveryPipelineBuild]
   * [Release][deliveryPipelineRelease]
@@ -52,12 +53,13 @@
   [gcp]: []
 
 [cloudNative]: []
-  [cloudNativeTwelveFactor]: https://github.com/klagan/learning/wiki/cloudNativeTwelveFactor
+  [cloudNativeTwelveFactor]: https://github.com/klagan/learning/wiki/The-Twelve-Factor-Application
+  [cloudNativeAz]: https://github/com/klagan/learning/wiki/Azure-Well-Architected-Framework
 
-[deliveryPipeline]: []
-  [deliveryPipelineBuild]: https://github.com/klagan/learning/wiki/deliveryPipelineBuild
-  [deliveryPipelineRelease]: https://github.com/klagan/learning/wiki/deliveryPipelineRelease
-  [deliveryPipelineRun]: https://github.com/klagan/learning/wiki/deliveryPipelineRun
+[deliveryPipeline]: https://github.com/klagan/learning/wiki/Delivery-pipeline
+  [deliveryPipelineBuild]: https://github.com/klagan/learning/wiki/Delivery-pipeline--Build
+  [deliveryPipelineRelease]: https://github.com/klagan/learning/wiki/Delivery-pipeline--Release
+  [deliveryPipelineRun]: https://github.com/klagan/learning/wiki/Delivery-pipeline--Run
 
 [dev]: []
   [devDotnetcore]: []
@@ -69,8 +71,8 @@
     [devBashSudo]: https://github.com/klagan/learning/wiki/Bash-sudo
     [devBashPython]: https://github.com/klagan/learning/wiki/Bash-Python
   [devPwsh]: []
-  [devDb]: https://github.com/klagan/learning/wiki/devDb
-  [devSql]: https://github.com/klagan/learning/wiki/devSql
+  [devDb]: https://github.com/klagan/learning/wiki/Database-theory
+  [devSql]: https://github.com/klagan/learning/wiki/SQL
   [devDocker]: []
   [devK8s]: []
     [devK8sNav]: https://github.com/klagan/learning/wiki/K8S-Navigation

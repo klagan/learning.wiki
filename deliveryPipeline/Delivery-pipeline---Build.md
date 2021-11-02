@@ -1,8 +1,6 @@
-# Getting started
+# Introduction
 
-This is the process by which on commit, the changes are tested against automated test scripts to verify the accuracy of the change against a specification.
-
-The end result would be confidence that the change matches specification.
+The *build* stage encapsulates all activities involved in determining requirements, implementing the requirements and packaging the requirements.
 
 ## Packaging
 
