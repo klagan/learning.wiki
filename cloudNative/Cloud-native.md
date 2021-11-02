@@ -1,4 +1,4 @@
-# Cloud native factors
+# Factors for better cloud services
 
 ## Resiliency
 
