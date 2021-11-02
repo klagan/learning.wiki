@@ -54,7 +54,7 @@
 
 [cloudNative]: []
   [cloudNativeTwelveFactor]: https://github.com/klagan/learning/wiki/The-Twelve-Factor-Application
-  [cloudNativeAz]: https://github/com/klagan/learning/wiki/Azure-Well-Architected-Framework
+  [cloudNativeAz]: https://github.com/klagan/learning/wiki/Azure-Well-Architected-Framework
 
 [deliveryPipeline]: https://github.com/klagan/learning/wiki/Delivery-pipeline
   [deliveryPipelineBuild]: https://github.com/klagan/learning/wiki/Delivery-pipeline---Build
