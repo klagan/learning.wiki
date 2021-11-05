@@ -24,6 +24,10 @@ To check the syntax we need to `POST` THE `.YAML` to the endpoint `POST dev.azur
 Donovan Brown wrote a powershell library - [VSTeam](https://github.com/MethodsAndPractices/vsteam) - that helps simplify a lot of Azure DevOps interactions.  One of the modules simplifies the `.yaml` syntax validation.
 
 ```powershell
+# login to azure devops
+$pat=$(az account get-access-token --query "{accessToken:accessToken}" -o tsv)
+echo $pat | az devops login
+
 # install the powershell library
 Install-Module -Name VSTeam -RequiredVersion 6.4.6
 
