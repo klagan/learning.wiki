@@ -28,15 +28,17 @@ Donovan Brown wrote a powershell library - [VSTeam](https://github.com/MethodsAn
 $pat=$(az account get-access-token --query "{accessToken:accessToken}" -o tsv)
 echo $pat | az devops login
 
-# install the powershell library
+# install the PowerShell library
 Install-Module -Name VSTeam -RequiredVersion 6.4.6
 
 # set the environment
-Set-VSTeam
+# https://methodsandpractices.github.io/vsteam-docs/docs/modules/vsteam/commands/Set-VSTeamAccount/
+# <account> is found in devops URL: https://dev.azure.com/laganslabs-it is account: laganlabs-it
+Set-VSTeamAccount -Account <account> -SecurePersonalAccessToken $(ConvertTo-SecureString $pat -AsPlainText -Force)    
 
 $pipelineName='my-pipeline'
 $pipelineId=$(az pipelines list --query "[?name=='$pipelineName'].{Id:id}" -o tsv)
 
-# run validation on pipeline $pipelineId for project MyProject with yaml azure-pipelines.yml
+# run validation on pipeline $pipelineId for project MyProject with YAML azure-pipelines.yml
 Test-VSTeamYamlPipeline -PipelineId $pipelineId -FilePath .\azure-pipelines.yml -ProjectName MyProject
 ```
