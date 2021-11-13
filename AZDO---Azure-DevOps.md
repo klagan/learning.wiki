@@ -1,5 +1,7 @@
 # Getting started
 
+<should write some blurb here>
+
 ## Useful links
 
 ### Pipelines
