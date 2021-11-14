@@ -69,7 +69,7 @@
   [azcli]: https://github.com/klagan/learning/wiki/az-devops
   [devLinux]: [https://github.com/klagan/learning/wiki]
   [git]: https://github.com/klagan/learning/wiki/Troubleshooting
-  [vim]: 
+  [vim]: https:github.com/klagan/learning/wiki/vim
   [devBash]: [https://github.com/klagan/learning/wiki]
     [devBashDates]: https://github.com/klagan/learning/wiki/Bash-dates
     [devBashDisks]: https://github.com/klagan/learning/wiki/Bash-disks
