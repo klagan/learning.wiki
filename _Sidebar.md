@@ -20,7 +20,7 @@
   * [Release][deliveryPipelineRelease]
   * [Run][deliveryPipelineRun]
 * [Development][dev]
-  * [.Net Core][devDotnetcore]
+  * [.NET Core][devDotnetcore]
   * [AZ CLI][azcli]
   * [Linux][devLinux]
   * [git][git]
