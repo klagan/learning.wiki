@@ -41,17 +41,17 @@
 
 [home]: https://github.com/klagan/learning/wiki/Home
 
-[cloudProvider]: []
+[cloudProvider]: [none]
   [az]: https://github.com/klagan/learning/wiki/az
-    [azAzdo]: [https://github.com/klagan/learning/wiki/AZDO---Azure-DevOps]
+    [azAzdo]: https://github.com/klagan/learning/wiki/AZDO---Azure-DevOps
       [azAzdoYaml]: https://github.com/klagan/learning/wiki/AZDO---Azure-DevOps
     [azAad]: https://github.com/klagan/learning/wiki/azAad
     [azGateways]: https://github.com/klagan/learning/wiki/azGateways
     [azApim]: https://github.com/klagan/learning/wiki/azApim
     [azSql]: https://github.com/klagan/learning/wiki/azSql
     [azKql]: https://github.com/klagan/learning/wiki/azKql
-  [aws]: []
-  [gcp]: []
+  [aws]: [none]
+  [gcp]: [none]
 
 [cloudNative]: https://github.com/klagan/learning/wiki/Cloud-native
   [cloudNativeTwelveFactor]: https://github.com/klagan/learning/wiki/The-Twelve-Factor-Application
