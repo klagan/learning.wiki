@@ -21,6 +21,7 @@
   * [Run][deliveryPipelineRun]
 * [Development][dev]
   * [.Net Core][devDotnetcore]
+  * [AZ CLI][azcli]
   * [Linux][devLinux]
   * [git][git]
   * [Bash][devBash]
@@ -64,6 +65,7 @@
 
 [dev]: [https://github.com/klagan/learning/wiki]
   [devDotnetcore]: https://github.com/klagan/learning/wiki/.NET-Core
+  [azcli]: https://github.com/klagan/learning/wiki/az-devops
   [devLinux]: [https://github.com/klagan/learning/wiki]
   [git]: https://github.com/klagan/learning/wiki/Troubleshooting
   [devBash]: [https://github.com/klagan/learning/wiki]
