@@ -40,10 +40,10 @@
 
 [home]: https://github.com/klagan/learning/wiki/Home
 
-[cloudProvider]: []
+[cloudProvider]: [ ]
   [az]: https://github.com/klagan/learning/wiki/az
-    [azAzdo]: []
-      [azAzdoYaml]: https://github.com/klagan/learning/wiki/azAzdoYaml
+    [azAzdo]: [https://github.com/klagan/learning/wiki/AZDO---Azure-DevOps]
+      [azAzdoYaml]: https://github.com/klagan/learning/wiki/AZDO---Azure-DevOps
     [azAad]: https://github.com/klagan/learning/wiki/azAad
     [azGateways]: https://github.com/klagan/learning/wiki/azGateways
     [azApim]: https://github.com/klagan/learning/wiki/azApim
@@ -61,20 +61,20 @@
   [deliveryPipelineRelease]: https://github.com/klagan/learning/wiki/Delivery-pipeline---Release
   [deliveryPipelineRun]: https://github.com/klagan/learning/wiki/Delivery-pipeline---Run
 
-[dev]: []
-  [devDotnetcore]: []
-  [devLinux]: []
-  [devBash]: []
+[dev]: [ ]
+  [devDotnetcore]: https://github.com/klagan/learning/wiki/.NET-Core
+  [devLinux]: [ ]
+  [devBash]: [ ]
     [devBashDates]: https://github.com/klagan/learning/wiki/Bash-dates
     [devBashDisks]: https://github.com/klagan/learning/wiki/Bash-disks
     [devBashRest]: https://github.com/klagan/learning/wiki/Bash-REST
     [devBashSudo]: https://github.com/klagan/learning/wiki/Bash-sudo
     [devBashPython]: https://github.com/klagan/learning/wiki/Bash-Python
-  [devPwsh]: []
+  [devPwsh]: [ ]
   [devDb]: https://github.com/klagan/learning/wiki/Database-theory
   [devSql]: https://github.com/klagan/learning/wiki/SQL
-  [devDocker]: []
-  [devK8s]: []
+  [devDocker]: [ ]
+  [devK8s]: [ ]
     [devK8sNav]: https://github.com/klagan/learning/wiki/K8S-Navigation
     [devK8sResources]: https://github.com/klagan/learning/wiki/K8S-Resources
     [devK8sIng]: https://github.com/klagan/learning/wiki/K8S-Ingress
