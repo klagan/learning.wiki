@@ -50,8 +50,8 @@
     [azApim]: https://github.com/klagan/learning/wiki/azApim
     [azSql]: https://github.com/klagan/learning/wiki/azSql
     [azKql]: https://github.com/klagan/learning/wiki/azKql
-  [aws]: [none]
-  [gcp]: [none]
+  [aws]: [https://github.com/klagan/learning/wiki]
+  [gcp]: [https://github.com/klagan/learning/wiki]
 
 [cloudNative]: https://github.com/klagan/learning/wiki/Cloud-native
   [cloudNativeTwelveFactor]: https://github.com/klagan/learning/wiki/The-Twelve-Factor-Application
@@ -62,21 +62,21 @@
   [deliveryPipelineRelease]: https://github.com/klagan/learning/wiki/Delivery-pipeline---Release
   [deliveryPipelineRun]: https://github.com/klagan/learning/wiki/Delivery-pipeline---Run
 
-[dev]: [ ]
+[dev]: [https://github.com/klagan/learning/wiki]
   [devDotnetcore]: https://github.com/klagan/learning/wiki/.NET-Core
-  [devLinux]: [ ]
+  [devLinux]: [https://github.com/klagan/learning/wiki]
   [git]: https://github.com/klagan/learning/wiki/Troubleshooting
-  [devBash]: [ ]
+  [devBash]: [https://github.com/klagan/learning/wiki]
     [devBashDates]: https://github.com/klagan/learning/wiki/Bash-dates
     [devBashDisks]: https://github.com/klagan/learning/wiki/Bash-disks
     [devBashRest]: https://github.com/klagan/learning/wiki/Bash-REST
     [devBashSudo]: https://github.com/klagan/learning/wiki/Bash-sudo
     [devBashPython]: https://github.com/klagan/learning/wiki/Bash-Python
-  [devPwsh]: [ ]
+  [devPwsh]: [https://github.com/klagan/learning/wiki]
   [devDb]: https://github.com/klagan/learning/wiki/Database-theory
   [devSql]: https://github.com/klagan/learning/wiki/SQL
-  [devDocker]: [ ]
-  [devK8s]: [ ]
+  [devDocker]: [https://github.com/klagan/learning/wiki]
+  [devK8s]: [https://github.com/klagan/learning/wiki]
     [devK8sNav]: https://github.com/klagan/learning/wiki/K8S-Navigation
     [devK8sResources]: https://github.com/klagan/learning/wiki/K8S-Resources
     [devK8sIng]: https://github.com/klagan/learning/wiki/K8S-Ingress
