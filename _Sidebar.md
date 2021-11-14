@@ -22,6 +22,7 @@
 * [Development][dev]
   * [.Net Core][devDotnetcore]
   * [Linux][devLinux]
+  * [git][git]
   * [Bash][devBash]
     * [Dates][devBashDates]
     * [Disks][devBashDisks]
@@ -64,6 +65,7 @@
 [dev]: [ ]
   [devDotnetcore]: https://github.com/klagan/learning/wiki/.NET-Core
   [devLinux]: [ ]
+  [git]: https://github.com/klagan/learning/wiki/Troubleshooting
   [devBash]: [ ]
     [devBashDates]: https://github.com/klagan/learning/wiki/Bash-dates
     [devBashDisks]: https://github.com/klagan/learning/wiki/Bash-disks
