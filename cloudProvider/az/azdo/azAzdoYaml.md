@@ -1,4 +1,4 @@
-# Getting started
+## "Dry run' YAML templates before committing to a repository
 
 Building `YAML` files is fraught with issues in basic syntax.  We can mitigate a lot of the back and forth in testing the pipeline by validating the syntax in a `what if` scenario.
 
@@ -42,3 +42,22 @@ $pipelineId=$(az pipelines list --query "[?name=='$pipelineName'].{Id:id}" -o ts
 # run validation on pipeline $pipelineId for project MyProject with YAML azure-pipelines.yml
 Test-VSTeamYamlPipeline -PipelineId $pipelineId -FilePath .\azure-pipelines.yml -ProjectName MyProject
 ```
+
+## Managing versioning
+
+This AZDO task will update the title of the build and the version number.  It is an example of being in control of the version format.
+
+> `$offset` is a `counter` variable defined outside the snippet
+
+```yaml
+- task: PowerShell@2
+  displayName: Set the name of the build (i.e. the Build.BuildNumber)
+  inputs:
+    targetType: 'inline'
+    script: |
+      [int] $buildIdWithOffset = ([int] $(Build.BuildId)) + ([int] $(offset))
+      [string] $buildName = "$(major).$(minor).$buildIdWithOffset"
+      Write-Host "Setting the name of the build to '$buildName'."
+      Write-Host "##vso[build.updatebuildnumber]$buildName"
+```
+
