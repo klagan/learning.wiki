@@ -46,7 +46,7 @@
 [cloudProvider]: [https://github.com/klagan/learning/wiki]
   [az]: https://github.com/klagan/learning/wiki/az
     [azAzdo]: https://github.com/klagan/learning/wiki/AZDO---Azure-DevOps
-      [azAzdoYaml]: https://github.com/klagan/learning/wiki/AZDO---Azure-DevOps
+      [azAzdoYaml]: https://github.com/klagan/learning/wiki/AZDO---YAML
     [azAad]: https://github.com/klagan/learning/wiki/azAad
     [azGateways]: https://github.com/klagan/learning/wiki/azGateways
     [azApim]: https://github.com/klagan/learning/wiki/azApim
