@@ -25,3 +25,7 @@ ssh-add --apple-use-keychain ~/.ssh/id_rsa
 ```bash
 sudo chown -R $(whoami) /usr/local/share/man/man8
 ```
+
+## ssh-add returns with: `Error connecting to agent: No such file or directory`
+
+The `ssh-agent` is not running so we need to set it: `ssh-agent pwsh` workd for me
