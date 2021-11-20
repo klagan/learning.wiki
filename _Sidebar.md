@@ -21,6 +21,7 @@
   * [Run][deliveryPipelineRun]
 * [Development][dev]
   * [.NET Core][devDotnetcore]
+    * [Versioning][devDotnetcoreVersioning]
   * [AZ CLI][azcli]
   * [Linux][devLinux]
   * [git][git]
