@@ -66,6 +66,7 @@
 
 [dev]: [https://github.com/klagan/learning/wiki]
   [devDotnetcore]: https://github.com/klagan/learning/wiki/.NET-Core
+    [devDotnetcoreVersioning]: https://github.com/klagan/learning/wiki/.NET-Versioning 
   [azcli]: https://github.com/klagan/learning/wiki/az-devops
   [devLinux]: [https://github.com/klagan/learning/wiki]
   [git]: https://github.com/klagan/learning/wiki/Troubleshooting
