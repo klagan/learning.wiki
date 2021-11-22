@@ -39,3 +39,5 @@ Both a client and an end user entity could be a resource owners.
 ## **Hybrid grant**
 
 - May be returned the authorisation code and either the id token or authorisation token or both
+
+![aad](.images/security/oauth-cheatsheet.png)
