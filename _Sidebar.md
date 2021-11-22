@@ -41,6 +41,7 @@
     * [Resources][devK8sResources]
     * [Ingress][devK8sIng]
 * [Security][security]
+  * [OAuth2 Flows][securityOAuth2Flows]
 
 [home]: https://github.com/klagan/learning/wiki/Home
 
@@ -88,3 +89,4 @@
     [devK8sIng]: https://github.com/klagan/learning/wiki/K8S-Ingress
 
 [security]: https://github.com/klagan/learning/wiki/security
+  [securityOAuth2Flows]: https://github.com/klagan/learning/wiki/Security-OAuth2-Flows
