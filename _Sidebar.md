@@ -5,6 +5,7 @@
   * [Azure][az]
     * [Azure DevOps][azAzdo]
       * [YAML][azAzdoYaml]
+      * [Terraform SP][azAzdoSp]
     * [Azure Active Directory][azAad]
     * [Gateways][azGateways]
     * [API Management Service][azApim]
@@ -49,6 +50,7 @@
   [az]: https://github.com/klagan/learning/wiki/az
     [azAzdo]: https://github.com/klagan/learning/wiki/AZDO---Azure-DevOps
       [azAzdoYaml]: https://github.com/klagan/learning/wiki/AZDO---YAML
+      [azAzdoSp]: https://github.com/klagan/learning/wiki/AZDO--SP-for-Terraform
     [azAad]: https://github.com/klagan/learning/wiki/azAad
     [azGateways]: https://github.com/klagan/learning/wiki/azGateways
     [azApim]: https://github.com/klagan/learning/wiki/azApim
