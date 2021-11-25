@@ -27,7 +27,7 @@ Create a file as below, editing what you need.  The `Id` needs to be a unique GU
   "DataActions": [],
   "NotDataActions": [],
   "AssignableScopes": [
-    "/subscriptions/d95eedb9-9f6e-4823-9911-e4b3416a65af"
+    "/subscriptions/aaaaaaaa-bbbb-bbbb-bbbb-cccccccccccc"
   ]
 }
 ```
