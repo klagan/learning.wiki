@@ -49,12 +49,12 @@ API management service (APIM) enables the management and access to APIs. It cont
             </expose-headers>
         </cors>
         <validate-jwt header-name="Authorization" failed-validation-httpcode="401" failed-validation-error-message="Unauthorized API Call" require-expiration-time="true" require-signed-tokens="true">
-            <openid-config url="https://login.microsoftonline.com/dbc0b3d7-2cd0-4005-a69a-78bae0530978/v2.0/.well-known/openid-configuration" />
+            <openid-config url="https://login.microsoftonline.com/aaaaaaaa-bbbb-bbbb-bbbb-cccccccccccc/v2.0/.well-known/openid-configuration" />
             <audiences>
-                <audience>cdf0d60d-e236-4914-85b1-972818c65baa</audience>
+                <audience>aaaaaaaa-bbbb-bbbb-bbbb-cccccccccccc</audience>
             </audiences>
             <issuers>
-                <issuer>https://login.microsoftonline.com/dbc0b3d7-2cd0-4005-a69a-78bae0530978/v2.0</issuer>
+                <issuer>https://login.microsoftonline.com/aaaaaaaa-bbbb-bbbb-bbbb-cccccccccccc/v2.0</issuer>
             </issuers>
         </validate-jwt>
         <set-backend-service backend-id="coreapi-backend" />
