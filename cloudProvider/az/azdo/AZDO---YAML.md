@@ -25,8 +25,9 @@ Donovan Brown wrote a powershell library - [VSTeam](https://github.com/MethodsAn
 
 ```powershell
 # login to azure devops
-$pat=$(az account get-access-token --query "{accessToken:accessToken}" -o tsv)
-echo $pat | az devops login
+# i couldn't get this to work with a sevrice principal so had to do a manual (user) `az login`
+# $pat=$(az account get-access-token --query "{accessToken:accessToken}" -o tsv)
+# echo $pat | az devops login
 
 # install the PowerShell library
 Install-Module -Name VSTeam -RequiredVersion 6.4.6
