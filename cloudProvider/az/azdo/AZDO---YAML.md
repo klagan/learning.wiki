@@ -24,24 +24,60 @@ To check the syntax we need to `POST` THE `.YAML` to the endpoint `POST dev.azur
 Donovan Brown wrote a powershell library - [VSTeam](https://github.com/MethodsAndPractices/vsteam) - that helps simplify a lot of Azure DevOps interactions.  One of the modules simplifies the `.yaml` syntax validation.
 
 ```powershell
-# login to azure devops
-# i couldn't get this to work with a sevrice principal so had to do a manual (user) `az login`
-# $pat=$(az account get-access-token --query "{accessToken:accessToken}" -o tsv)
-# echo $pat | az devops login
+#======================================================================================
+# Create a PAT in AZDO
+#======================================================================================
+$accessToken = $(Get-AzAccessToken).Token | ConvertTo-SecureString -AsPlainText -Force
+
+$Params = @{
+    Uri = "https://vssps.dev.azure.com/ikitsolutions/_apis/tokens/pats?api-version=6.1-preview.1"
+    Authentication = "Bearer"
+    Token = $accessToken
+    Method = 'POST'
+    ContentType = 'application/json'
+    Body = '{
+        "displayName": "Temporary automated YAML preview",
+        "scope": "vso.build_execute vso.release_manage",
+        "validTo": "2022-12-01T23:46:23.319Z",
+        "allOrgs": false
+        }'
+}
+
+$patResult = Invoke-RestMethod @Params
+$pat = $patResult.patToken.token
+
+Write-Output $pat | az devops login
+
+#======================================================================================
+# Validate YAML pipeline
+#======================================================================================
 
 # install the PowerShell library
-Install-Module -Name VSTeam -RequiredVersion 6.4.6
+Import-Module -Name VSTeam -RequiredVersion 6.4.6
 
 # set the environment
 # https://methodsandpractices.github.io/vsteam-docs/docs/modules/vsteam/commands/Set-VSTeamAccount/
 # <account> is found in devops URL: https://dev.azure.com/laganslabs-it is account: laganlabs-it
-Set-VSTeamAccount -Account <account> -SecurePersonalAccessToken $(ConvertTo-SecureString $pat -AsPlainText -Force)    
+Set-VSTeamAccount -Account ikitsolutions -SecurePersonalAccessToken $(ConvertTo-SecureString $pat -AsPlainText -Force)    
 
-$pipelineName='my-pipeline'
+$pipelineName='preview-pipelines'
 $pipelineId=$(az pipelines list --query "[?name=='$pipelineName'].{Id:id}" -o tsv)
 
 # run validation on pipeline $pipelineId for project MyProject with YAML azure-pipelines.yml
-Test-VSTeamYamlPipeline -PipelineId $pipelineId -FilePath .\azure-pipelines.yml -ProjectName MyProject
+Test-VSTeamYamlPipeline -PipelineId $pipelineId -FilePath .\azure-pipelines.yml -ProjectName Samples
+
+#======================================================================================
+# Delete the PAT from AZDO
+#======================================================================================
+
+$Params = @{
+    Uri = "https://vssps.dev.azure.com/ikitsolutions/_apis/tokens/pats?authorizationId={0}&api-version=6.1-preview.1" -f $patResult.patToken.authorizationId
+    Authentication = "Bearer"
+    Token = $accessToken 
+    Method = 'DELETE'
+}
+
+Invoke-RestMethod @Params
 ```
 
 ## Managing versioning
