@@ -2,6 +2,10 @@
 
 [should write some blurb here]
 
+> Temporary: 
+>
+> [Cost management report](https://github.com/klagan/samples-powershell/blob/6d900467e4aab8a655036c811468ec6ff214a585/samples/Get-ConsumptionUsageDetail.ps1)
+
 ## Useful links
 
 ### Pipelines
