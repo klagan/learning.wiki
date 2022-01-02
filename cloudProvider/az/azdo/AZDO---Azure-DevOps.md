@@ -11,3 +11,7 @@
 ### Pipelines
 
 - [Environment variables](https://docs.microsoft.com/azure/devops/pipelines/process/variables?view=azure-devops&tabs=classic%2Cbatch#environment-variables)
+
+### Administration
+
+- [Password expiration policy](https://docs.microsoft.com/en-us/azure/active-directory/authentication/concept-sspr-policy)
